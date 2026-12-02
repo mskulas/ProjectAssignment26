@@ -20,15 +20,13 @@ class CheckScripts:
     @staticmethod
     def GetTPM():
         return """
-        $tpm = Get-CimInstance -Namespace "Root\CIMv2\Security\MicrosoftTpm" -Class Win32_Tpm
+        $tpm = Get-Tpm
         if ($tpm) {
             [PSCustomObject]@{
-                IsEnabled = $tpm.IsEnabled()
-                IsActivated = $tpm.IsActivated()
-                IsOwned = $tpm.IsOwned()
-                ManufacturerID = $tpm.ManufacturerID
-                ManufacturerVersion = $tpm.ManufacturerVersion
-                SpecVersion = $tpm.SpecVersion
+                TpmPresent = $tpm.TpmPresent
+                TpmReady = $tpm.TpmReady
+                TpmEnabled = $tpm.TpmEnabled
+                TpmActivated = $tpm.TpmActivated
             } | ConvertTo-Json -Depth 3
         } else {
             Write-Output "TPM not found"
