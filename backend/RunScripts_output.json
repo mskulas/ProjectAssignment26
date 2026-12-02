@@ -43,7 +43,7 @@
     "IsAdmin": true
   },
   "Missing updates": {
-    "Title": "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.463.458.0) - Current Channel (Broad)",
+    "Title": "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.463.544.0) - Current Channel (Broad)",
     "Description": "Install this update to revise the files that are used to detect viruses, spyware, and other potentially unwanted software. Once you have installed this item, it cannot be removed.",
     "KBArticleIDs": "2267602",
     "IsDownloaded": false,
@@ -51,10 +51,10 @@
   },
   "System log": {
     "LogName": null,
-    "Source": "Microsoft-Windows-Kernel-Processor-Power",
-    "EntryType": 2,
-    "TimeGenerated": "/Date(1795575242000)/",
-    "Message": "The speed of Hyper-V logical processor 11 is being limited by system firmware. The processor has been in this reduced performance state for 292674 seconds since the last report."
+    "Source": "Microsoft-Windows-Kernel-General",
+    "EntryType": 4,
+    "TimeGenerated": "/Date(1796063385000)/",
+    "Message": "The description for Event ID '16' in Source 'Microsoft-Windows-Kernel-General' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'63', '\\??\\C:\\Users\\Admin\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat', '172', '77'"
   },
   "System encryption": {
     "MountPoint": "C:",
@@ -66,7 +66,7 @@
       "Name": "Admin",
       "Enabled": true,
       "Description": "",
-      "LastLogon": "/Date(1795576259665)/",
+      "LastLogon": "/Date(1796063385876)/",
       "PasswordRequired": false,
       "PasswordChangeable": null,
       "PasswordExpires": null
